@@ -1,4 +1,5 @@
 node_modules/
 out/
 projects/*/out/
+projects/*/audio_*.mp3
 .env
